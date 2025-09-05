@@ -65,3 +65,8 @@ Response code `200: OK`
         ]
     }
 }`
+
+
+
+#### Parameters
+parameter1 - this is when you should use it; type optionalMandatory; do we have prefixed value, enter an example....
