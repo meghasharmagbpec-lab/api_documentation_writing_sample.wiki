@@ -18,3 +18,48 @@ What can you expect as a response...
 What can you do with this Stripe API.
 As a developer, you can use this Stripe API to
  - check balance on the credit card
+### Balance
+Use the balance request to find out the balance amount in the credit card.
+`GET` operation is possible only for this request.
+The Endpoit URL for this operation:
+
+`{{baseUrl}}/v1/balance`
+
+Response will return standard codes.
+Response code `200: OK`
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "refund_and_dispute_prefunding": {
+        "available": [
+            {
+                "amount": 0,
+                "currency": "usd"
+            }
+        ],
+        "pending": [
+            {
+                "amount": 0,
+                "currency": "usd"
+            }
+        ]
+    }
+}`
