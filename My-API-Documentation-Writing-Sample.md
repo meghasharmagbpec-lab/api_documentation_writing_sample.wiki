@@ -27,6 +27,8 @@ The Endpoit URL for this operation:
 
 Response will return standard codes.
 Response code `200: OK`
+
+
 `{
     "object": "balance",
     "available": [
