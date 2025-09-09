@@ -6,8 +6,8 @@ This is the technical writing portfolio of Megha Sharma.
 ## How to connect to Stripe API
 .... To connect to Stripe API, you need to use the https://api.stripe.com base URL
 You also need to register for an account on stripe.com to be able to get the full access.
-## How to Authenticate to teh Stripe API
-navigate and obtain the api key
+## How to Authenticate to the Stripe API
+Navigate and obtain the api key
 Stripe API supports the following types of authentication:
 Bearer token
 ..give an example of how it may look like - token
@@ -17,7 +17,7 @@ What can you expect as a response...
 ## Functionality
 What can you do with this Stripe API.
 As a developer, you can use this Stripe API to
- - check balance on the credit card
+ - Check balance on the credit card
 ### Balance
 Use the balance request to find out the balance amount in the credit card.
 `GET` operation is possible only for this request.
